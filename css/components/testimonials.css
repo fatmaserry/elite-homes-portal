@@ -1,0 +1,160 @@
+.testimonials-section {
+  background: linear-gradient(
+    to right,
+    var(--color-violet-900),
+    var(--color-purple-900)
+  );
+}
+
+.testimonial-badge::before {
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-amber-400),
+    var(--color-amber-500)
+  );
+}
+
+.testimonial-badge::after {
+  background: linear-gradient(
+    to left,
+    transparent,
+    var(--color-fuchsia-400),
+    var(--color-amber-500)
+  );
+}
+
+.text-violet-200 {
+  color: var(--color-violet-200);
+}
+
+.testimonial-wrap {
+  max-width: var(--container-6xl);
+}
+
+.testimonial-card {
+  max-width: var(--container-4xl);
+  padding: 2rem;
+  border-radius: var(--radius-2xl);
+}
+
+.testimonials-section .carousel-item {
+  transition: transform 0.8s var(--ease-in-out);
+  padding-inline: 0.75rem;
+}
+
+.testimonial-stars {
+  color: var(--color-amber-400);
+  font-size: var(--text-xl);
+}
+
+.testimonial-quote {
+  font-size: var(--text-xl);
+  line-height: var(--leading-relaxed);
+  color: var(--color-gray-700);
+  margin-bottom: 2rem;
+}
+
+.testimonial-avatar {
+  width: 4rem;
+  height: 4rem;
+  object-fit: cover;
+}
+
+.testimonial-name {
+  font-size: var(--text-lg);
+}
+
+.testimonial-control {
+  width: 3rem;
+  height: 3rem;
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%);
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+  opacity: 1;
+  transition: background-color 0.3s ease;
+}
+
+.testimonial-control:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+.testimonial-control.carousel-control-prev {
+  left: 1rem;
+}
+
+.testimonial-control.carousel-control-next {
+  right: 1rem;
+}
+
+.testimonial-dots {
+  position: static;
+  margin: 2rem 0 0;
+}
+
+.testimonial-dots [data-bs-target] {
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 0;
+  border-radius: 50%;
+  margin: 0 0.25rem;
+  background-color: rgba(255, 255, 255, 0.3);
+  opacity: 1;
+  transition: background-color 0.3s ease;
+}
+
+.testimonial-dots [data-bs-target].active {
+  background-color: #fff;
+}
+
+.decor-blob,
+.decor-ring {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.decor-blob {
+  width: 24rem;
+  height: 24rem;
+  opacity: 0.5;
+}
+
+.decor-blob-violet {
+  top: -10rem;
+  right: -10rem;
+  background-color: var(--color-violet-100);
+}
+
+.decor-blob-purple {
+  bottom: -10rem;
+  left: -10rem;
+  background-color: var(--color-purple-100);
+}
+
+.decor-ring {
+  border: 4px solid transparent;
+}
+
+.decor-ring-violet {
+  top: 5rem;
+  right: 5rem;
+  width: 8rem;
+  height: 8rem;
+  border-color: var(--color-violet-200);
+}
+
+.decor-ring-purple {
+  bottom: 8rem;
+  left: 8rem;
+  width: 6rem;
+  height: 6rem;
+  border-color: var(--color-purple-200);
+}

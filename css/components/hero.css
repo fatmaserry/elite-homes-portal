@@ -1,0 +1,93 @@
+.hero {
+  font-family: EXO, sans-serif;
+  min-height: 93vh;
+  display: flex;
+  align-items: center;
+  padding: 5rem 1rem;
+  background:
+    linear-gradient(to right, rgba(77, 23, 154, 0.8), rgba(89, 22, 139, 0.8)),
+    url("../../assets/hero-bg-img.png") center / cover no-repeat;
+}
+
+.hero-inner {
+  max-width: var(--container-4xl);
+}
+.hero-stats {
+  max-width: var(--container-3xl);
+}
+
+.hero-title {
+  font-size: var(--text-5xl);
+  line-height: var(--leading-tight);
+}
+
+.hero-subtitle {
+  max-width: var(--container-2xl);
+  font-size: var(--text-xl);
+  line-height: var(--leading-relaxed);
+  color: var(--color-gray-200);
+}
+
+/* Search card */
+.search-card {
+  background: var(--color-white);
+  border-radius: var(--radius-2xl);
+  padding: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+.search-card .form-label {
+  font-size: var(--text-sm);
+  text-align: center;
+  width: 100%;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-gray-700);
+  margin-bottom: 0.5rem;
+}
+.search-card .form-control,
+.search-card .form-select {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-lg);
+}
+.search-card .form-control:focus,
+.search-card .form-select:focus {
+  border-color: var(--color-violet-500);
+  box-shadow: 0 0 0 0.25rem rgba(139, 92, 246, 0.35);
+}
+.search-card .btn-gradient-violet {
+  padding: 1rem 2rem;
+  font-size: var(--text-lg);
+  border-radius: var(--radius-lg);
+}
+
+/* Location input icon */
+.search-card .search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-gray-400);
+  pointer-events: none;
+}
+.search-card .form-control.has-icon {
+  padding-left: 3rem;
+}
+
+/* Stats row */
+.hero-stat-number {
+  font-size: var(--text-3xl);
+  line-height: var(--text-3xl--line-height);
+}
+.hero-stat-label {
+  color: var(--color-violet-200);
+}
+
+@media (min-width: 992px) {
+  .hero {
+    padding: 0;
+    background-attachment: fixed;
+  }
+  .hero-title {
+    font-size: var(--text-6xl);
+  }
+}

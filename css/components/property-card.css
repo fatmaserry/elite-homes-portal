@@ -1,0 +1,48 @@
+.property-media {
+  height: 16rem;
+}
+
+.property-media img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.property-media:hover img {
+  transform: scale(1.1);
+}
+
+.badge-violet {
+  background-color: #7c3aed;
+}
+
+.badge-green {
+  background-color: #16a34a;
+}
+
+.badge-amber {
+  background-color: #d97706;
+}
+
+.icon-circle {
+  background-color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+}
+
+.icon-circle i {
+  color: #4b5563;
+  transition: color 0.2s ease;
+}
+
+.icon-circle:hover i {
+  color: #ef4444;
+}
+
+.photo-count {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.agent-avatar {
+  width: 2rem;
+  height: 2rem;
+  object-fit: cover;
+}

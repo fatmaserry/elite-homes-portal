@@ -1,0 +1,166 @@
+.services-wrap {
+  max-width: var(--container-6xl);
+}
+
+.services-tabs {
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.services-tabs .nav-link {
+  padding: 1rem 1.5rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-gray-600);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  transition: all 0.2s ease;
+}
+
+.services-tabs .nav-link:hover {
+  color: var(--color-violet-600);
+  border-bottom-color: var(--color-violet-300);
+}
+
+.services-tabs .nav-link.active {
+  color: var(--color-violet-600);
+  border-bottom-color: var(--color-violet-600);
+  background-color: var(--color-violet-50);
+}
+
+/* Heading + lead */
+.services-heading {
+  font-size: var(--text-3xl);
+  line-height: var(--text-3xl--line-height);
+}
+
+.services-lead {
+  font-size: var(--text-lg);
+  line-height: var(--text-lg--line-height);
+  margin-bottom: 2rem;
+}
+
+/* Feature icon tile */
+.feature-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  border-radius: var(--radius-lg);
+  font-size: var(--text-lg);
+}
+
+/* Themed CTA button */
+.btn-theme {
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  border-radius: var(--radius-lg);
+}
+
+/* Image */
+.services-img {
+  height: 24rem;
+  object-fit: cover;
+  border-radius: var(--radius-2xl);
+}
+
+/* Floating stat card */
+.stat-card {
+  bottom: -1.5rem;
+  border-radius: var(--radius-lg);
+}
+
+.stat-card-start {
+  left: -1.5rem;
+}
+
+.stat-card-end {
+  right: -1.5rem;
+}
+
+@media (max-width: 575.98px) {
+  .stat-card-start {
+    left: 1rem;
+  }
+  .stat-card-end {
+    right: 1rem;
+  }
+}
+
+/* Per-tab color themes (icon tile / button / stat number) */
+.theme-violet .feature-icon {
+  background-color: var(--color-violet-100);
+  color: var(--color-violet-600);
+}
+.theme-violet .btn-theme {
+  background-color: var(--color-violet-600);
+}
+.theme-violet .btn-theme:hover {
+  background-color: var(--color-violet-700);
+  color: var(--color-white);
+}
+.theme-violet .stat-value {
+  color: var(--color-violet-600);
+}
+
+.theme-green .feature-icon {
+  background-color: var(--color-green-100);
+  color: var(--color-green-600);
+}
+.theme-green .btn-theme {
+  background-color: var(--color-green-600);
+}
+.theme-green .btn-theme:hover {
+  background-color: var(--color-green-700);
+  color: var(--color-white);
+}
+.theme-green .stat-value {
+  color: var(--color-green-600);
+}
+
+.theme-purple .feature-icon {
+  background-color: var(--color-purple-100);
+  color: var(--color-purple-600);
+}
+.theme-purple .btn-theme {
+  background-color: var(--color-purple-600);
+}
+.theme-purple .btn-theme:hover {
+  background-color: var(--color-purple-700);
+  color: var(--color-white);
+}
+.theme-purple .stat-value {
+  color: var(--color-purple-600);
+}
+
+.theme-yellow .feature-icon {
+  background-color: var(--color-yellow-100);
+  color: var(--color-yellow-600);
+}
+.theme-yellow .btn-theme {
+  background-color: var(--color-yellow-600);
+}
+.theme-yellow .btn-theme:hover {
+  background-color: var(--color-yellow-700);
+  color: var(--color-white);
+}
+.theme-yellow .stat-value {
+  color: var(--color-yellow-600);
+}
+
+.theme-indigo .feature-icon {
+  background-color: var(--color-indigo-100);
+  color: var(--color-indigo-600);
+}
+.theme-indigo .btn-theme {
+  background-color: var(--color-indigo-600);
+}
+.theme-indigo .btn-theme:hover {
+  background-color: var(--color-indigo-700);
+  color: var(--color-white);
+}
+.theme-indigo .stat-value {
+  color: var(--color-indigo-600);
+}
